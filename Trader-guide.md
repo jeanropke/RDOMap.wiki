@@ -4,7 +4,7 @@
 ## Meat types:
 | MEAT | ANIMALS |
 |:---|---:|
-|Stringy Meat       | Armadillo, Badger, Bat, Beaver, Chipmunk, Coyote, <br> Fox, Muskrat, Opossum, Raccoon, Rat, Skunk, Snake, Squirrel |
+| Stringy Meat      | Armadillo, Badger, Bat, Beaver, Chipmunk, Coyote, <br> Fox, Muskrat, Opossum, Raccoon, Rat, Skunk, Snake, Squirrel |
 | Gritty fish       | Bluegill, Bullhead Catfish, Channel Catfish, Longnose Gar |
 | Herptile Meat     | Frog, Gila Monster, Iguana, Toad, Turtle |
 | Gamey Bird        | Waxwing, Cardinal, Blue Jay, Condor, Cormorant, Crow, Eagle, Egret, <br> Hawk, Heron, Loon, Oriole, Owl, Pigeon, Quail, Raven, Booby, Robin, <br> Spoonbill, Gull, Songbird, Sparrow, Vulture, Crane, Woodpecker |
@@ -56,14 +56,14 @@ last two columns
   - parts column: all parts by name and amount
   - p=pelt or skin, f=own feather, ff=flight feather, gbm=gamey bird meat
   - last column: 100% prices of parts not mentioned individually otherwise
-  
+
 <br>
 <br>
 
  ## Satchel animals
-| 	         | trade       |	butcher	    | T all	      | meat        |	B all     |                     |	parts	base prices |
+| 	         | trade       |	butcher	    | T all	      | meat        |	B all     | parts               | base prices       |
 |------------|-------------|--------------|-------------|-------------|-----------|---------------------|-------------------|
-| storage    | satchel     | satchel	    | satchel	    | satchel	    |           | satchel             |                   |
+| storage    | satchel     | satchel	    | satchel	    | satchel	    | satchel   |                     |                   |
 | quail      | 3.44	       | 2.75	        | 1.08	      | 1.2         |	3	        | 3×f 3×ff 2×game	    | .45               |
 | squirrel   | 2.19        |	1.75        |	1           |	.25         |	1.1       | p tail stringy .75  | .1                |
 | tiny birds (b)| 1.25     |	1	          | .81         | .25         | 1.6	      | 3×f 3×ff gbm	      | .3                |
@@ -88,7 +88,7 @@ last two columns
 |-------------|-------------|-------------|-------------|-----------|-------------|-------------|-------------|-------------|
 | storage	    | side        |	side        |	satch.      |	satch.    |	satchel     |	mix	        |	            |             |
 | muskrat *** | 5           |	4	          | 2.44        |	.75	      | 2.7         |	4.7         | p scent 2×stringy |	1.95  |
-| rabbit ***  |	4.38		    | 3.5	        | 1.44      	| 1.2		    | 2.35	      | 4.1         | p 2×game		  | 1.15        |
+| rabbit ***  |	4.38		    | 3.5	        | 1.44      	| 1.2		    | 2.35	      | 4.1         | p 2×game		  | 1.15      |
 | badger	    | 3.75        |	3		        | 1.71	      | .5	      | 2		        | 3.5		      | p claw 2×stringy | 1.25 .25|
 | gila m.     |	3.44	      | 2.75        | 3.44!       | .5        | 1.75        | 3.13        | p 2×herptile | 1.25       |
 | iguana	    | 3.13        | 2.5	        | 1.44	      | .5        | 1.65        | 2.9         | p 2×herptile | 1.15       |
@@ -110,7 +110,7 @@ last two columns
 ## Horse side birds
 |    	      |trade   | 	but.  | T all   | 	meat | 	B sat. | 	B all	 | parts	| feath. |
 |-----------|--------|--------|---------|--------|---------|---------|--------|--------|
-| storage	  | side	 | side	  | sat.	 | sat.	    | sat.	 | mix		 |        |
+| storage	  | side	 | side	  | sat.	 | sat.	    | sat.	 | mix		 |        |        |
 | spoonbill ***	 | 5	 | 4	 | 1.44	 | .5	 | 2.9	 | 4.9	 | 1×f 3×ff 2×gbm	 | 1.95 |
 | pelican	 | 4.69	 | 3.75	 | 2.43	 | 1.2	 | 5.25	 | 7.13	 | 3×f 3×ff 2×exotic	 | 1.2 |
 | eagle	 | 4.38	 | 3.5	 | 3.12	 | .5	 | 5.7	 | 7.45	 | 3×f 3×ff talon 2×gbm	 | 1.5 .25 |
@@ -118,20 +118,20 @@ last two columns
 | reddish egret	 | 4.38	 | 3.5	 | 1.32	 | .5	 | 2.7	 | 4.45	 | 1×f 3×ff 2×gbm	 | 1.75 |
 | snowy egret	 | 4.38	 | 3.5	 | .42!	 | .5	 | 3.45	 | 5.2	 | 1×f 3×ff 2×gbm	 | 2.5 |
 | condor, hawk, owl ***	 | 4.06	 | 3.25	 | 2.97	 | .5	 | 5.45	 | 7.08	 | 3×f 3×ff 2×gbm	 | 1.5 |
-| heron	 | 4.06	 | 3.25	 | 1.17	 | .5	 | 2.45	 | 4.08	 | 1×f 3×ff 2×gbm	 | 1.5
-| pheasanta	 | 3.75	 | 3	 | 1.08	 | 1.45	 | 3.25	 | 4.75	 | 3×f 3×ff fat 2×game	 | .45 |
+| heron	 | 4.06	 | 3.25	 | 1.17	 | .5	 | 2.45	 | 4.08	 | 1×f 3×ff 2×gbm	 | 1.5 |
+| pheasant(a)	 | 3.75	 | 3	 | 1.08	 | 1.45	 | 3.25	 | 4.75	 | 3×f 3×ff fat 2×game	 | .45 |
 | vulture, crane	 | 3.44	 | 2.75	 | 2.43	 | .5	 | 4.55	 | 5.93	 | 3×f 3×ff 2×gbm	 | 1.2 |
-| loona, cormoranta ***	 | 3.44	 | 2.75	 | 2.43	 | .5	 | 4.55	 | 5.93	 | 3×f 3×ff 2×gbm	 | 1.2 |
-| ducka	 | 3.44	 | 2.75	 | .81	 | 1.45	 | 2.8	 | 4.18	 | 3×f 3×ff fat 2×game	 | .3 |
+| loon(a), cormorant(a) ***	 | 3.44	 | 2.75	 | 2.43	 | .5	 | 4.55	 | 5.93	 | 3×f 3×ff 2×gbm	 | 1.2 |
+| duck(a)	 | 3.44	 | 2.75	 | .81	 | 1.45	 | 2.8	 | 4.18	 | 3×f 3×ff fat 2×game	 | .3 |
 | goose	 | 3.13	 | 2.5	 | 1.08	 | 1.05	 | 2.85	 | 4.1	 | 3×f 3×ff fat 2×plump	 | .45 |
-| roostera, turkey	 | 2.5	 | 2	 | .81	 | .8	 | 2.15	 | 3.15	 | 3×f 2×plump	 | .45 |
-| prairie chickena	 | 2.5	 | 2	 | .81	 | .8	 | 2.15	 | 3.15	 | 3×f 3×ff ×plump | .3 |
+| rooster(a), turkey	 | 2.5	 | 2	 | .81	 | .8	 | 2.15	 | 3.15	 | 3×f 2×plump	 | .45 |
+| prairie chicken(a)	 | 2.5	 | 2	 | .81	 | .8	 | 2.15	 | 3.15	 | 3×f 3×ff ×plump | .3 |
 | spoonbill **	 | 2.4	 | 2.4	 | 1.44	 | .5	 | 2.9	 | 4.1	 | 1×f 3×ff 2×gbm	 | 1.95 |
 | condor, hawk, owl **	 | 1.95	 | 1.95	 | 2.97	 | .5	 | 5.45	 | 6.43	 | 3×f 3×ff 2×gbm	 | 1.5 |
-| chickena	 | 2.19	 | 1.75	 | .54	 | .8	 | 1.7	 | 2.58	 | 3×f 2×plump	 | .3 |
-| ravena	 | 2.19	 | 1.75	 | 1.08	 | .5	 | 2.3	 | 3.18	 | 3×f  | 3×ff  | 2×gbm	 | .45 |
-| seagulla	 | 1.88	 | 1.5	 | .81	 | .5	 | 1.55	 | 2.3	 | 3×f 3×ff 2×gbm	 | .3 |
-| loona, cormo.a ** deg.	 | 1.65	 | 1.65	 | 1.62	 | .25	 | 2.95	 | 3.78	 | 2×f 2×ff gbm	 | 1.2 |
+| chicken(a)	 | 2.19	 | 1.75	 | .54	 | .8	 | 1.7	 | 2.58	 | 3×f 2×plump	 | .3 |
+| raven(a)	 | 2.19	 | 1.75	 | 1.08	 | .5	 | 2.3	 | 3.18	 | 3×f  | 3×ff  | 2×gbm	 | .45 |
+| seagull(a)	 | 1.88	 | 1.5	 | .81	 | .5	 | 1.55	 | 2.3	 | 3×f 3×ff 2×gbm	 | .3 |
+| loon(a), cormo.(a) ** deg.	 | 1.65	 | 1.65	 | 1.62	 | .25	 | 2.95	 | 3.78	 | 2×f 2×ff gbm	 | 1.2 |
 
   - use varmint rifle, except: a use small game arrows, use auto-aim point
   - loot is always “full” if correctly shot
@@ -204,15 +204,15 @@ last two columns
 | boar			|    |    | 2.90	 | 2.63	 | 2.05	 | 2.1	 | 4.6	 | 4.6 | p tusk fat 4×po	 | .45|
 | pronghorn	 | 8.13	 | 6.5	 | 2.5	 | 2.5	 | 2.4	 | 2	 | 4.4	 | 7.65 | p 4×venison|
 | small gator	 | 8.13	 | 6.5	 | 1.86!	 | 1.38	 | .75	 | 3.5	 | 5.05	 | 8.3 | p 2×tooth big	 | .4|
-| beaverv	 | 6.56	 | 5.25	 | 3.13	 | 3.13	 | 1	 | 2.5	 | 3.5	 | 6.13 | p scent fat 2×s|
+| beaver(v)	 | 6.56	 | 5.25	 | 3.13	 | 3.13	 | 1	 | 2.5	 | 3.5	 | 6.13 | p scent fat 2×s|
 | wolf	 | 6.56	 | 5.25	 | 1.88	 | 1.88	 | 3.45	 | 1.5	 | 4.95	 | 7.58 | p heart 4×big	 | .45|
 | buck **	 | 6	 | 6	 | 2.58	 | 1.95	 | 2.4	 | 1.95	 | 5.4	 | 8.4 | p antler 4×veni	 | 1.05|
-| foxr	 | 5.63	 | 4.5	 | 2.81	 | 2.81	 | .75	 | 2.25	 | 3	 | 5.25 | p 3×stringy|
+| fox(r)	 | 5.63	 | 4.5	 | 2.81	 | 2.81	 | .75	 | 2.25	 | 3	 | 5.25 | p 3×stringy|
 | panther rui.	 | 5.6	 | 5.6	 | 2.5	 | 2.5	 | 1.5	 | 2.5	 | 4	 | 6.8 | p 2×big|
 | cougar ruin	 | 5.4	 | 5.4	 | 2.3	 | 2	 | 1.5	 | 2	 | 4	 | 6.7 | p 1×fang 2×big	 | .5|
 | pig (r)	 | 5	 | 4	 | 1.25	 | 1.25	 | 1.6	 | 1	 | 2.6	 | 4.6 | p fat 3×pork|
-| goat,sheepr	 | 4.38	 | 3.5	 | 1.88	 | 1.88	 | .9	 | 1.5	 | 2.4	 | 4.15 | p 3×mutton|
-| coyoter	 | 4.38	 | 3.5	 | 1.88	 | 1.88	 | .75 | 1.5	 | 2.25	 | 4 | p 3×stringy|
+| goat, sheep(r)	 | 4.38	 | 3.5	 | 1.88	 | 1.88	 | .9	 | 1.5	 | 2.4	 | 4.15 | p 3×mutton|
+| coyote(r)	 | 4.38	 | 3.5	 | 1.88	 | 1.88	 | .75 | 1.5	 | 2.25	 | 4 | p 3×stringy|
 | peccary		 |  |  | 	1.75	 | 1.75	 | 2.05	 | 1.4	 | 3.45	 | 3.45 | p fat 4×pork|
 | turtle	 | 2.81	 | 2.25	 | 0	 | 0	 | .75	 | 0	 | .75	 | 1.88	 | 3×herptile|
 
@@ -358,7 +358,7 @@ last two columns
 
     - as birds have no star-related loot, only a perfect kill is relevant for plucking
 
-- exceptions to generalekill rules
+- exceptions to generale kill rules
 
     - currently repeater animals can also be hunted with rifles with no degradation
 
